@@ -1,4 +1,4 @@
-# Welcome! This Wiki has some guides for editing the [text](https://ach2026.ach.org/). 
+# Welcome! This Wiki has some guides for editing the [ACH 2026 conference website](https://ach2026.ach.org/). 
 
 ## Main Navigation Pages
 1. Home  
