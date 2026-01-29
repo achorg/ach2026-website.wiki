@@ -7,8 +7,8 @@ Main Navigation Pages:
 4. People
 5. Policies: <br>
         -  Code of Conduct <br>
-        *  Accessibility <br>
-        *  Privacy
+        -  Accessibility <br>
+        -  Privacy
 
 # People
 This page lists the names and affiliation for the organizing committee members, and it will eventually list the all the names conference volunteers to acknowledge their labor. 
