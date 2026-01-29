@@ -6,9 +6,9 @@ Main Navigation Pages:
 3. Regional Hubs
 4. People
 5. Policies:
-        - Code of Conduct
-        - Accessibility
-        - Privacy
+        *  Code of Conduct
+        *  Accessibility
+        *  Privacy
 
 # People
 This page lists the names and affiliation for the organizing committee members, and it will eventually list the all the names conference volunteers to acknowledge their labor. 
