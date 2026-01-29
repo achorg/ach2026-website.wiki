@@ -1,6 +1,6 @@
 Welcome! This Wiki has guides for editing the [ACH 2026 conference website](https://ach2026.ach.org/). 
 
-Main Navigation Pages:
+# Main Navigation Pages
 1. Home  
 2. CFP
 3. Regional Hubs
