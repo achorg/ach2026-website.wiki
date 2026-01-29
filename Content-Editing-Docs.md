@@ -3,7 +3,7 @@ Welcome! This Wiki has guides for editing the [ACH 2026 conference website](http
 # Website Setup
 The ACH Conference website is built using the [eleventy/11ty](https://www.11ty.dev/) static framework and uses [Netlify](https://www.netlify.com/) for hosting. 
 
-For details on how to setup a conference website, [read more here](url). 
+For details on how to setup a conference website, [read more here](New Conference Website Setup). 
 
 # Main Navigation Pages
 1. Home  
