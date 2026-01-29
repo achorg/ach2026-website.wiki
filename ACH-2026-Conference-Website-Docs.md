@@ -1,5 +1,10 @@
 Welcome! This Wiki has guides for editing the [ACH 2026 conference website](https://ach2026.ach.org/). 
 
+# Inital Website Setup
+The ACH Conference website is built using the [eleventy/11ty](https://www.11ty.dev/) static framework and uses [Netlify](https://www.netlify.com/) for hosting. 
+
+For details on how to setup a conference website, [read more here](url). 
+
 # Main Navigation Pages
 1. Home  
 2. CFP
@@ -11,6 +16,6 @@ Welcome! This Wiki has guides for editing the [ACH 2026 conference website](http
         -  Privacy
 
 # People
-This page lists the names and affiliation for the organizing committee members, and it will eventually list the all the names conference volunteers to acknowledge their labor. 
+This page lists the names and affiliation for the organizing committee members. It will eventually list the all the names conference of volunteers, acknowledging their labor. 
 
-To edit the content on this page, look for the `people.yaml` file under `_data/`.
+To edit the **content** on this page, look for the `people.yaml` file under `_data/`.
