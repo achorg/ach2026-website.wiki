@@ -1,9 +1,9 @@
 # Main Navigation Pages
-1. Home  
-2. CFP
-3. Regional Hubs
-4. People
-5. Policies: <br>
+* Home  
+* CFP
+* Regional Hubs
+* People
+* Policies: <br>
         -  Code of Conduct <br>
         -  Accessibility <br>
         -  Privacy
